@@ -23,13 +23,11 @@ gallery:
     alt: "Université Marie et Louis Pasteur"
 ---
 
-The European Summer University in Digital Humanities "Culture and Technology" will take place at the Université Marie et Louis Pasteur in Besançon, France **from 6 to 18 July 2026**. 
+The **European Summer University in Digital Humanities "Culture and Technology" (ESU DH C&T)** is an intensive international summer school focused on digital methods in the humanities.
 
-Learn more about the ESU [here]({{ '/about/' | relative_url }}){:target="_blank"} and about the ESU in Besançon [here]({{ '/esubesancon/' | relative_url }}).
-<!-- The ESU in Besançon is sponsored by [DARIAH](https://esudh.github.io/application/#dariah-scholarships) and [CLARIN](https://www.clarin.eu/). [Transkribus](https://www.transkribus.org/scholarship) will also offer 10 scholarships of 3000 credits each. -->
+After 16 editions in [Besançon](https://esudh.github.io/esubesancon/), [Cluj-Napoca](https://esu-ct.conference.ubbcluj.ro/), and [Leipzig](https://fdhl.info/archiv/), where it originated in 2009, **the ESU is seeking a new host institution.** The spirit of ESU spreads beyond the actual workshops and the acquisition of methods, skills, tools, or the development of one's own project. Participants are guided towards integration into a broader Digital Humanities perspective through lectures and presentations on more complex projects where more than one skill or tool would come together to foster critical discussions about DH’s relationship to academia and society. Most importantly, ESU’s greatest achievement is community building across countries, nationalities, languages, cultures, and genders. It fosters mentoring, scholarly feedback, and aims to offer financial support to boost accessibility.
 
-The [applications]({{ '/application/' | relative_url }}) are open **from March 23 to May 31**, the deadline has been extended for one week! We will all be very happy to welcome you in Besançon! Check back for more details and do not hesitate to contact us!
-
+Learn more about the ESU [here]({{ '/about/' | relative_url }}) and read the Call for Hosts [here]({{ '/call2027/' | relative_url }}).
 
 We are grateful to our partners and supporters of the school:
 
