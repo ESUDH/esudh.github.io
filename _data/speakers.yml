@@ -55,7 +55,8 @@
 - name: "Voica Pușcașiu"
   surname: "Puscasiu"
   hidden: true
-  affiliation: "Babeș-Bolyai University Cluj-Napoca, Romania"
+  steering: true
+  affiliation: "*vice-chair*; Babeș-Bolyai University Cluj-Napoca, Romania"
   bio: |
     Voica Pușcașiu is a Lecturer in Modern and Contemporary Art History at Babeș-Bolyai University Cluj-Napoca and is determined to broaden the classical curricula towards methods belonging to the Digital Humanities. Her main research interests are sociological approaches to art in public spaces and conceptualizing through data visualization, particularly digital interactive cartography.
   url: ""
@@ -80,7 +81,7 @@
 - name: "Giovanni Pietro Vitali"
   surname: "Vitali"
   hidden: true
-  steering: true
+  steering: false
   affiliation: "University of Versailles Saint-Quentin-en-Yvelines, France"
   bio: |
     Giovanni Pietro Vitali is Associate Professor in Cultural History and Digital Humanities at Versailles Saint-Quentin-en-Yvelines University – Paris-Saclay University. Previously he was Marie Curie Research Fellow at University College Cork in collaboration with the University of Reading and New York University. His MSCA project, Last Letters from the World Wars: Forming Italian Language, Identity and Memory in Texts of Conflict, dealt with a linguistic and thematic analysis of the last letters of people sentenced to death during the First and the Second World Wars. From 2014 to 2018, he worked in France as a lecturer of Italian Studies at the University of Lorraine and the University of Poitiers. In 2018 he became an associate researcher at University of Oxford where he is the Digital Humanities advisor of the Prismatic Translation project.
@@ -89,9 +90,10 @@
 - name: "Simone Rebora"
   surname: "Rebora"
   hidden: true
-  affiliation: "University of Verona, Italy"
+  steering: true
+  affiliation: "*chair;*, University of Verona, Italy"
   bio: |
-    Simone Rebora is an associate professor of comparative literature at the University of Verona. As a postdoc, he worked at the Universities of Mainz, Bielefeld, Göttingen, and Basel. His main research interests are theory and history of literary historiography, reader response studies, and computational literary studies. His essays have been published in journals such as “PLOS ONE”, “Digital Scholarship in the Humanities”, and “Modern Language Notes”. In 2026, he will publish the monograph *Computational Literary Studies. Theory and Methods* (Routledge). He is currently chair of the “Digital Literary Studies” Special Interest Group (SIG-DLS) of the Alliance of Digital Humanities Organizations (ADHO) and chairperson of the “Digital Comparative Literature” Research Committee of the International Comparative Literature Association (ICLA DCL).
+    Simone Rebora is an associate professor of comparative literature at the University of Verona. As a postdoc, he worked at the Universities of Mainz, Bielefeld, Göttingen, and Basel. His main research interests are theory and history of literary historiography, reader response studies, and computational literary studies. His essays have been published in journals such as “PLOS ONE”, “Digital Scholarship in the Humanities”, and “Modern Language Notes”. In 2026, he published the monograph *Computational Literary Studies. Theory and Methods* (Routledge). He is currently chair of the “Digital Literary Studies” Special Interest Group (SIG-DLS) of the Alliance of Digital Humanities Organizations (ADHO) and chairperson of the “Digital Comparative Literature” Research Committee of the International Comparative Literature Association (ICLA DCL).
   url: "https://www.dlls.univr.it/?ent=persona&id=19903"
 
 - name: "David Wrisley"
@@ -124,7 +126,8 @@
 - name: "Chiara Zuanni"
   surname: "Zuanni"
   hidden: false
-  affiliation: "University for Continuing Education Krems / Chair of EADH"
+  steering: true
+  affiliation: "*ex-officio member*; University for Continuing Education Krems / Chair of EADH"
   bio: |
     Chiara Zuanni is a full professor of Digital Cultures and Digital Humanities at the University for Continuing Education Krems (since September 2025), Chair of the European Association for Digital Humanities (since April 2026), and an associate professor in digital humanities, museology-focused, at the University of Graz (since 2018), where she also completed an Habilitation in digital humanities, researching practices and uses surrounding museum data (2024). She has a PhD in museology from the University of Manchester (2016), and a BA in Classics and MA in Archaeology from the University of Bologna. Her research interests focus on the construction of knowledge in museums with digital methods, museum data practices, 3D and data-driven research methods in cultural heritage collections, and digital audience research.
   url: ""
@@ -175,7 +178,7 @@
 
 - name: "Jeremi Ochab"
   surname: "Ochab"
-  steering: true
+  steering: false
   hidden: true
   affiliation: "Jagiellonian University, Poland"
   bio: |
@@ -218,8 +221,23 @@
 - name: "Marion Benkaiouche"
   surname: "Benkaiouche"
   hidden: true
-  steering: true
+  steering: false
   affiliation: "*student representative*; Simon Fraser University, Canada"
   bio: |
   url: ""
 
+- name: "Julia"
+  surname: "Misersky"
+  hidden: true
+  steering: true
+  affiliation: "*ex-officio member*; CLARIN-ERIC"
+  bio: |
+  url: ""
+
+- name: "Rachele"
+  surname: "Rosina"
+  hidden: true
+  steering: true
+  affiliation: "*student representative*; King's College London, UK"
+  bio: |
+  url: ""
